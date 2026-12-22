@@ -8,6 +8,6 @@ binding = "ASSETS"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "jumbara-pmr-db"
-database_id = "c81ee6d1-1e65-417f-a76e-a036dc1abe8c"
+database_name = "jumbara-v2"
+database_id = "e1130534-0767-48f3-9e2e-67640484625d"
 migrations_dir = "migrations"
