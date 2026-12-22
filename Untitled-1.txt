@@ -1,0 +1,9 @@
+git config --global user.name "roziq"
+git config --global user.email "jumbarapmibangga@gmail.com"
+git init
+git add .
+git commit -m "Initial commit: Jumbara PMR Cloudflare"
+
+git branch -M main
+git remote add origin https://github.com/pmi-bangga/jumbara-pmr.git
+git push -u origin main

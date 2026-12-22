@@ -1,0 +1,13 @@
+name = "jumbara-pmr"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "jumbara-pmr-db"
+database_id = "c81ee6d1-1e65-417f-a76e-a036dc1abe8c"
+migrations_dir = "migrations"
